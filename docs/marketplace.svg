@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="247" height="52" viewBox="0 0 247 52">
+  <title>Get from Marketplace</title>
+  <defs>
+    <clipPath id="pill">
+      <rect x="1" y="1" width="245" height="48" rx="24"/>
+    </clipPath>
+  </defs>
+  <rect x="1" y="3" width="245" height="48" rx="24" opacity=".12"/>
+  <g clip-path="url(#pill)">
+    <rect width="247" height="50"/>
+    <path fill="#ff6b00" d="M145 49 194 1H246V49Z"/>
+    <path fill="#fa2057" d="M186 1H246V25Z"/>
+    <path fill="#ff3729" d="M190 49 246 25V49Z"/>
+  </g>
+  <text x="123.5" y="31" text-anchor="middle" fill="white" font-family="Inter, Arial, sans-serif"
+        font-size="16" textLength="168" lengthAdjust="spacingAndGlyphs">Get from Marketplace</text>
+</svg>
