@@ -6,7 +6,7 @@
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-name -->
     <name>SpectreTheme</name>
-    <version>1.1.0</version>
+    <version>1.2.0</version>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
     <vendor email="willwidlof@gmail.com" url="https://github.com/WillWidlof/SpectreTheme">Will Widlof</vendor>
@@ -18,9 +18,11 @@
     ]]></description>
 
     <change-notes><![CDATA[
-      1.1 Fixed several display errors, made the plugin compatible with the new UI<br>
-    ]]>
-    </change-notes>
+      1.2.0 – Islands support<br>
+      Added Spectre Islands for the Islands UI and renamed the original theme to Spectre Classic.<br>
+      Updated both themes with a darker, less saturated palette.<br>
+      Requires IntelliJ Platform 2025.3 or later.
+    ]]></change-notes>
 
     <!-- Product and plugin compatibility requirements.
          Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
@@ -30,5 +32,6 @@
          Read more: https://plugins.jetbrains.com/docs/intellij/plugin-extension-points.html -->
     <extensions defaultExtensionNs="com.intellij">
         <themeProvider id="com.widlofapps.theme.spectre" path="/theme/spectretheme.theme.json"/>
+        <themeProvider id="com.widlofapps.theme.spectre.islands" path="/theme/spectretheme_islands.theme.json"/>
     </extensions>
 </idea-plugin>

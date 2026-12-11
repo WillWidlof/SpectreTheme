@@ -1,17 +1,16 @@
 <scheme name="Spectre Code Style" version="2" parent_scheme="Darcula">
-  <idea-version since-build="241" until-build="251.*" />
   <colors>
-    <option name="BACKGROUND" value="#000F22" />
+    <option name="BACKGROUND" value="#0d121b" />
     <option name="LINE_SPACING" value="1.0" />
     <option name="EDITOR_FONT_SIZE" value="13" />
     <option name="EDITOR_FONT_NAME" value="JetBrains Mono" />
     <option name="CARET_COLOR" value="#ffffff" />
-    <option name="CARET_ROW_COLOR" value="#002E50" />
-    <option name="CONSOLE_BACKGROUND_KEY" value="#000F22" />
+    <option name="CARET_ROW_COLOR" value="#162232" />
+    <option name="CONSOLE_BACKGROUND_KEY" value="#0d121b" />
     <option name="DEFAULT_STRING" value="" />
     <option name="DEFAULT_TEXT" value="#BCBEC4" />
     <option name="DOCUMENTATION_COLOR" value="#000F1F" />
-    <option name="GUTTER_BACKGROUND" value="#21262e" />
+    <option name="GUTTER_BACKGROUND" value="#0d121b" />
     <option name="INFORMATION_HINT" value="#21262e" />
     <option name="MATCHED_BRACE_ATTRIBUTES" value="#" />
     <option name="NOTIFICATION_BACKGROUND" value="#21262e" />
@@ -91,20 +90,20 @@
     </option>
     <option name="TAB_UNSELECTED">
       <value>
-        <option name="BACKGROUND" value="#001B32" />
+        <option name="BACKGROUND" value="#101824" />
         <option name="FOREGROUND" value="#ffffff" />
       </value>
     </option>
     <option name="TAB_SELECTED">
       <value>
-        <option name="BACKGROUND" value="#000F22" />
+        <option name="BACKGROUND" value="#0d121b" />
         <option name="FOREGROUND" value="#ffffff" />
       </value>
     </option>
     <option name="TEXT">
       <value>
         <option name="FOREGROUND" value="#c2c8d1" />
-        <option name="BACKGROUND" value="#030A1A" />
+        <option name="BACKGROUND" value="#0d121b" />
       </value>
     </option>
     <option name="TAB_SELECTED_INACTIVE">

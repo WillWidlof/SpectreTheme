@@ -1,10 +1,23 @@
+# Gradle and Kotlin caches and build outputs
+.gradle/
+.kotlin/
+build/
 
-out/production/SpectreTheme/META-INF/plugin.xml
-resources/META-INF/plugin.xml
-SpectreTheme.jar
-resources/META-INF/plugin.xml
-.idea
-/.idea/
-/.idea/*
-SpectreTheme.iml
-local.properties
+# IntelliJ Platform Gradle Plugin cache and local sandbox
+.intellijPlatform/
+/idea-sandbox/
+
+# IntelliJ IDEA project metadata and compiler output
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Local configuration and macOS metadata
+/local.properties
+.DS_Store
+
+# Legacy plugin packaging outputs
+/SpectreTheme.jar
+/resources/META-INF/plugin.xml
