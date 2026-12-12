@@ -8,7 +8,7 @@ plugins {
 }
 
 group = "com.widlofapps.theme.spectre"
-version = "1.2.0"
+version = "1.2.1"
 
 repositories {
     mavenCentral()
@@ -50,6 +50,13 @@ intellijPlatform {
 }
 
 tasks {
+    processResources {
+        from("docs/icon.svg") {
+            into("META-INF")
+            rename { "pluginIcon.svg" }
+        }
+    }
+
     // Set the JVM compatibility versions
     withType<JavaCompile> {
         sourceCompatibility = "21"

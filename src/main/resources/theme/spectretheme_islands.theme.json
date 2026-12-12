@@ -26,6 +26,12 @@
       "borderColor": "#0d121b"
     },
     "MainWindow.background": "#101824",
+    "MainWindow.Tab": {
+      "background": "#101824",
+      "selectedBackground": "#0d121b",
+      "hoverBackground": "#1b2a3e",
+      "separatorColor": "#202f42"
+    },
     "alt": {
       "MainWindow.background": "#172335",
       "MainToolbar.background": "#172335",
@@ -63,6 +69,7 @@
         "borderColor": "#0d121b"
       },
       "HeaderTab": {
+        "selectedBackground": "#0d121b",
         "hoverBackground": "#1b2a3e",
         "hoverInactiveBackground": "#1b2a3e",
         "selectedInactiveBackground": "#131d2b",
@@ -90,7 +97,7 @@
       "hoverBackground": "#1b2a3e",
       "hoverInactiveBackground": "#1b2a3e",
       "underlinedBorderColor": "#567da9",
-      "underlinedTabBackground": "#131d2b",
+      "underlinedTabBackground": "#0d121b",
       "inactiveUnderlinedTabBorderColor": "#354961",
       "inactiveUnderlinedTabBackground": "#0d121b"
     },

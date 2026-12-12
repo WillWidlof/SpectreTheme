@@ -6,7 +6,14 @@
     <option name="EDITOR_FONT_NAME" value="JetBrains Mono" />
     <option name="CARET_COLOR" value="#ffffff" />
     <option name="CARET_ROW_COLOR" value="#162232" />
-    <option name="CONSOLE_BACKGROUND_KEY" value="#0d121b" />
+    <option name="CONSOLE_BACKGROUND_KEY" value="0d121b" />
+    <option name="BLOCK_TERMINAL_DEFAULT_BACKGROUND" value="0d121b" />
+    <option name="BLOCK_TERMINAL_BLOCK_BACKGROUND_START" value="0d121b" />
+    <option name="BLOCK_TERMINAL_BLOCK_BACKGROUND_END" value="0d121b" />
+    <option name="BLOCK_TERMINAL_HOVERED_BLOCK_BACKGROUND_START" value="131d2b" />
+    <option name="BLOCK_TERMINAL_HOVERED_BLOCK_BACKGROUND_END" value="131d2b" />
+    <option name="BLOCK_TERMINAL_SELECTED_BLOCK_BACKGROUND" value="253b55" />
+    <option name="BLOCK_TERMINAL_INACTIVE_SELECTED_BLOCK_BACKGROUND" value="1b2a3e" />
     <option name="DEFAULT_STRING" value="" />
     <option name="DEFAULT_TEXT" value="#BCBEC4" />
     <option name="DOCUMENTATION_COLOR" value="#000F1F" />
@@ -176,9 +183,89 @@
         <option name="FOREGROUND" value="f75464" />
       </value>
     </option>
+    <option name="CONSOLE_BLACK_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="101824" />
+      </value>
+    </option>
+    <option name="CONSOLE_RED_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="f77686" />
+      </value>
+    </option>
+    <option name="CONSOLE_GREEN_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="83cf98" />
+      </value>
+    </option>
+    <option name="CONSOLE_YELLOW_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="eac27c" />
+      </value>
+    </option>
+    <option name="CONSOLE_BLUE_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="75aaff" />
+      </value>
+    </option>
+    <option name="CONSOLE_MAGENTA_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="c89bfa" />
+      </value>
+    </option>
+    <option name="CONSOLE_CYAN_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="65cfda" />
+      </value>
+    </option>
+    <option name="CONSOLE_GRAY_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="c2c8d1" />
+      </value>
+    </option>
+    <option name="CONSOLE_DARKGRAY_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="878d98" />
+      </value>
+    </option>
+    <option name="CONSOLE_RED_BRIGHT_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="ff98a4" />
+      </value>
+    </option>
+    <option name="CONSOLE_GREEN_BRIGHT_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="a2e8b3" />
+      </value>
+    </option>
+    <option name="CONSOLE_YELLOW_BRIGHT_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="ffda96" />
+      </value>
+    </option>
+    <option name="CONSOLE_BLUE_BRIGHT_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="9bc4ff" />
+      </value>
+    </option>
+    <option name="CONSOLE_MAGENTA_BRIGHT_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="dbbaff" />
+      </value>
+    </option>
+    <option name="CONSOLE_CYAN_BRIGHT_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="92e8ef" />
+      </value>
+    </option>
+    <option name="CONSOLE_WHITE_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="ffffff" />
+      </value>
+    </option>
     <option name="CONSOLE_NORMAL_OUTPUT">
       <value>
-        <option name="FOREGROUND" value="bcbec4" />
+        <option name="FOREGROUND" value="c2c8d1" />
       </value>
     </option>
     <option name="CONSOLE_RANGE_TO_EXECUTE">
